@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "GigaDevice",
+    "part_number": "GD32C231F6/F8PxTR",
+    "document": "GD32C231xx 数据手册",
+    "revision": "1.7 (2026-06-15)"
+  },
+  "package": {
+    "name": "TSSOP20 (P)",
+    "nominal_ball_count": 20,
+    "extra_ground_ball_count": 0,
+    "body_mm": [6.5, 4.4],
+    "pitch_mm": 0.65
+  },
+  "pdf_table": {
+    "pages": "42-44",
+    "table_indices": [0],
+    "columns": {
+      "pin_name": 0,
+      "position": 1,
+      "functions": [4],
+      "notes": [3]
+    },
+    "expected_table_positions": 20,
+    "position_pattern": "^(?:[1-9]|1[0-9]|20)$",
+    "pin_name_patterns": [
+      "VDD/VDDA/VREFP",
+      "VSS/VSSA/VREFN",
+      "PA11\\[PA9\\]",
+      "PA12\\[PA10\\]",
+      "PA14-BOOT0",
+      "PF2-NRST",
+      "PC14-OSCXIN",
+      "PC15-OSCXOUT",
+      "P[A-F][0-9]{1,2}"
+    ],
+    "kind_overrides": {
+      "VDD/VDDA/VREFP": "power",
+      "VSS/VSSA/VREFN": "ground",
+      "PF2-NRST": "reset"
+    },
+    "fallback_pin_from_functions": true,
+    "append_continuation_rows": true,
+    "compact_function_whitespace": true,
+    "function_prefixes": [
+      "TIMER", "USART", "SPI", "I2S", "I2C", "ADC", "CMP", "RTC",
+      "WKUP", "EVENTOUT", "OSC", "CK_OUT", "SWD", "SWCLK", "BOOT"
+    ],
+    "exclude_function_tokens": ["I", "O", "VREFP", "VREFN", "VDD", "VDDA", "VSS", "VSSA"]
+  },
+  "visual_verification_pages": [14, 42, 43, 44, 48, 49, 50, 51, 63, 76, 77, 109, 110, 115, 116],
+  "metadata": {
+    "document_status": "Released datasheet",
+    "package_code": "P = TSSOP20",
+    "ordering_codes": [
+      "GD32C231F8P6TR", "GD32C231F8P7TR", "GD32C231F6P6TR"
+    ],
+    "scope": "TSSOP20 family-level superset for F6/F8",
+    "csv_label": "GD32C231Fx"
+  }
+}

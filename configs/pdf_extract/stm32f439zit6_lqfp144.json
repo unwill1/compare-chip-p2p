@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "STMicroelectronics",
+    "part_number": "STM32F439ZIT6",
+    "document": "DS9484",
+    "revision": "14"
+  },
+  "package": {
+    "name": "LQFP144",
+    "nominal_ball_count": 144,
+    "extra_ground_ball_count": 0,
+    "body_mm": [20.0, 20.0],
+    "pitch_mm": 0.5
+  },
+  "pdf_table": {
+    "pages": "53-71",
+    "table_indices": "all",
+    "columns": {
+      "pin_name": 8,
+      "position": 1,
+      "functions": [12, 13],
+      "notes": [11]
+    },
+    "expected_table_positions": 144,
+    "position_pattern": "^(?:[1-9]|[1-9][0-9]|1[0-3][0-9]|14[0-4])$",
+    "pin_name_patterns": [
+      "P[A-I][0-9]{1,2}(?:_C)?",
+      "VCAP_[12]|PDR_ON|VREF\\+|VREF-|VSSA|VDDA|VBAT|VSS|VDD|NRST|BOOT0|NC"
+    ],
+    "pin_aliases": {
+      "PC14": "PC14-OSC32_IN",
+      "PC15": "PC15-OSC32_OUT",
+      "PH0": "PH0-OSC_IN",
+      "PH1": "PH1-OSC_OUT"
+    },
+    "kind_overrides": {
+      "PC14-OSC32_IN": "clock",
+      "PC15-OSC32_OUT": "clock",
+      "PH0-OSC_IN": "clock",
+      "PH1-OSC_OUT": "clock",
+      "PDR_ON": "special"
+    },
+    "function_prefixes": [
+      "TRACE", "TIMER", "TIM", "USART", "UART", "SPI", "I2S", "I2C", "SAI",
+      "FMC", "DCMI", "LCD", "SDIO", "CAN", "OTG", "ETH", "ADC", "DAC", "RTC",
+      "WKUP", "EVENTOUT", "MCO", "JT", "SWD"
+    ],
+    "fallback_pin_from_functions": false,
+    "append_continuation_rows": true
+  },
+  "visual_verification_pages": [47, 53, 71, 75, 85, 92],
+  "metadata": {
+    "document_status": "Production data",
+    "package_code": "Z/T = LQFP144",
+    "ordering_code": "STM32F439ZIT6",
+    "csv_label": "STM32F439ZIT6"
+  }
+}

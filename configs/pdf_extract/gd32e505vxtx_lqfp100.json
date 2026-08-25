@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "GigaDevice",
+    "part_number": "GD32E505VxTx (GD32E505VCT6/GD32E505VET6/GD32E505VET7)",
+    "document": "GD32E505xx Datasheet",
+    "revision": "2.1 (Jun. 2024)"
+  },
+  "package": {
+    "name": "LQFP100 (T)",
+    "nominal_ball_count": 100,
+    "extra_ground_ball_count": 0,
+    "body_mm": [14.0, 14.0],
+    "pitch_mm": 0.5
+  },
+  "pdf_table": {
+    "pages": "30-37",
+    "table_indices": [0],
+    "columns": {
+      "pin_name": 0,
+      "position": 1,
+      "functions": [4],
+      "notes": [3]
+    },
+    "expected_table_positions": 100,
+    "position_pattern": "^(?:[1-9]|[1-9][0-9]|100)$",
+    "pin_name_patterns": [
+      "P[A-E][0-9]{1,2}",
+      "PA0-WKUP",
+      "PC13-TAMPER-RTC",
+      "PC14-OSC32IN",
+      "PC15-OSC32OUT",
+      "OSCIN-PD0",
+      "OSCOUT-PD1",
+      "VSS(?:_[0-9]+)?",
+      "VDD(?:_[0-9]+)?",
+      "VSSA|VDDA|VREFN|VREFP|VBAT|NRST|BOOT0|NC"
+    ],
+    "kind_overrides": {
+      "PC14-OSC32IN": "clock",
+      "PC15-OSC32OUT": "clock",
+      "OSCIN-PD0": "clock",
+      "OSCOUT-PD1": "clock",
+      "VSS_1": "ground",
+      "VSS_2": "ground",
+      "VSS_3": "ground",
+      "VSS_4": "ground",
+      "VSS_5": "ground",
+      "NRST": "reset",
+      "BOOT0": "boot",
+      "NC": "nc"
+    },
+    "fallback_pin_from_functions": true,
+    "append_continuation_rows": true,
+    "compact_function_whitespace": true,
+    "function_prefixes": [
+      "TIMER", "USART", "UART", "SPI", "I2S", "I2C", "ADC", "DAC", "CMP",
+      "CAN", "USBHS", "EXMC", "SHRTIMER", "SQPI", "CTC", "RTC", "TAMPER",
+      "WKUP", "EVENTOUT", "TRACE", "SWD", "JTAG", "JT", "NJTRST", "OSC", "CK_OUT"
+    ],
+    "exclude_function_tokens": ["I", "O", "P", "5VT", "VSS", "VDD", "VSSA", "VDDA", "VREFN", "VREFP", "VBAT", "NRST", "BOOT0", "NC"]
+  },
+  "visual_verification_pages": [12, 30, 31, 32, 33, 34, 35, 36, 37, 55, 71, 96, 97, 102],
+  "metadata": {
+    "document_status": "Released datasheet",
+    "package_code": "V = 100 pins, T = LQFP",
+    "ordering_codes": ["GD32E505VCT6", "GD32E505VET6", "GD32E505VET7"],
+    "scope": "LQFP100 package-level family pinout; VE-only alternate functions are retained with datasheet footnote context",
+    "orientation": "Top view",
+    "csv_label": "GD32E505VxTx"
+  }
+}

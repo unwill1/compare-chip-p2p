@@ -1,0 +1,166 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "GIGADEVICE",
+    "part_number": "GD32E230F4/F6/F8PX",
+    "document": "GD32E230XX DATASHEET",
+    "revision": "2.8 (NOV. 2024)"
+  },
+  "package": {
+    "name": "TSSOP20 (P)",
+    "nominal_ball_count": 20,
+    "extra_ground_ball_count": 0,
+    "body_mm": [6.5, 4.4],
+    "pitch_mm": 0.65
+  },
+  "balls": {
+    "1": {
+      "name": "BOOT0",
+      "kind": "boot",
+      "functions": [],
+      "source_pages": [15, 36, 43],
+      "notes": "DEFAULT BOOT FROM MAIN FLASH; SYSTEM MEMORY AND SRAM BOOT ALSO SUPPORTED."
+    },
+    "2": {
+      "name": "PF0/OSCIN",
+      "kind": "gpio",
+      "functions": ["I2C0_SDA", "OSCIN"],
+      "source_pages": [15, 35, 40, 41, 60, 61],
+      "notes": "5VT. AF1=I2C0_SDA; OSCIN IS AN ADDITIONAL FUNCTION."
+    },
+    "3": {
+      "name": "PF1/OSCOUT",
+      "kind": "gpio",
+      "functions": ["I2C0_SCL", "OSCOUT"],
+      "source_pages": [15, 35, 40, 41, 60, 61],
+      "notes": "5VT. AF1=I2C0_SCL; OSCOUT IS AN ADDITIONAL FUNCTION."
+    },
+    "4": {
+      "name": "NRST",
+      "kind": "reset",
+      "functions": [],
+      "source_pages": [15, 35, 65],
+      "notes": "DEDICATED RESET PIN; INTERNAL PULL-UP."
+    },
+    "5": {
+      "name": "VDDA",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [15, 35, 43, 51, 66],
+      "notes": "ANALOG SUPPLY. CONNECT TO VDD; ADC OPERATION REQUIRES VDDA >= 2.4 V."
+    },
+    "6": {
+      "name": "PA0-WKUP",
+      "kind": "gpio",
+      "functions": ["USART0_CTS", "USART1_CTS", "CMP_OUT", "I2C1_SCL", "ADC_IN0", "CMP_IM6", "RTC_TAMP1", "WKUP0"],
+      "source_pages": [15, 35, 39, 41],
+      "notes": "AF1=USART0_CTS(F4)/USART1_CTS(F6/F8); AF4=I2C1_SCL(F8); AF7=CMP_OUT."
+    },
+    "7": {
+      "name": "PA1",
+      "kind": "gpio",
+      "functions": ["EVENTOUT", "USART0_RTS", "USART0_DE", "USART1_RTS", "USART1_DE", "I2C1_SDA", "TIMER14_CH0_ON", "ADC_IN1", "CMP_IP"],
+      "source_pages": [15, 35, 39, 41],
+      "notes": "AF0=EVENTOUT; AF1=USART0_RTS/DE(F4) OR USART1_RTS/DE(F6/F8); AF4=I2C1_SDA(F8); AF5=TIMER14_CH0_ON(F8)."
+    },
+    "8": {
+      "name": "PA2",
+      "kind": "gpio",
+      "functions": ["TIMER14_CH0", "USART0_TX", "USART1_TX", "ADC_IN2", "CMP_IM7"],
+      "source_pages": [15, 35, 39, 41],
+      "notes": "AF0=TIMER14_CH0(F8); AF1=USART0_TX(F4) OR USART1_TX(F6/F8)."
+    },
+    "9": {
+      "name": "PA3",
+      "kind": "gpio",
+      "functions": ["TIMER14_CH1", "USART0_RX", "USART1_RX", "ADC_IN3"],
+      "source_pages": [15, 35, 39, 41],
+      "notes": "AF0=TIMER14_CH1(F8); AF1=USART0_RX(F4) OR USART1_RX(F6/F8)."
+    },
+    "10": {
+      "name": "PA4",
+      "kind": "gpio",
+      "functions": ["SPI0_NSS", "I2S0_WS", "USART0_CK", "USART1_CK", "TIMER13_CH0", "SPI1_NSS", "ADC_IN4", "CMP_IM4"],
+      "source_pages": [15, 35, 39, 41],
+      "notes": "AF0=SPI0_NSS/I2S0_WS; AF1=USART0_CK(F4) OR USART1_CK(F6/F8); AF4=TIMER13_CH0; AF6=SPI1_NSS(F8)."
+    },
+    "11": {
+      "name": "PA5",
+      "kind": "gpio",
+      "functions": ["SPI0_SCK", "I2S0_CK", "ADC_IN5", "CMP_IM5"],
+      "source_pages": [15, 36, 39, 41],
+      "notes": "AF0=SPI0_SCK/I2S0_CK."
+    },
+    "12": {
+      "name": "PA6",
+      "kind": "gpio",
+      "functions": ["SPI0_MISO", "I2S0_MCK", "TIMER2_CH0", "TIMER0_BRKIN", "TIMER15_CH0", "EVENTOUT", "CMP_OUT", "ADC_IN6"],
+      "source_pages": [15, 36, 39, 41],
+      "notes": "AF0=SPI0_MISO/I2S0_MCK; AF1=TIMER2_CH0; AF2=TIMER0_BRKIN; AF5=TIMER15_CH0; AF6=EVENTOUT; AF7=CMP_OUT."
+    },
+    "13": {
+      "name": "PA7",
+      "kind": "gpio",
+      "functions": ["SPI0_MOSI", "I2S0_SD", "TIMER2_CH1", "TIMER0_CH0_ON", "TIMER13_CH0", "TIMER16_CH0", "EVENTOUT", "ADC_IN7"],
+      "source_pages": [15, 36, 39, 41],
+      "notes": "AF0=SPI0_MOSI/I2S0_SD; AF1=TIMER2_CH1; AF2=TIMER0_CH0_ON; AF4=TIMER13_CH0; AF5=TIMER16_CH0; AF6=EVENTOUT."
+    },
+    "14": {
+      "name": "PB1",
+      "kind": "gpio",
+      "functions": ["TIMER13_CH0", "TIMER2_CH3", "TIMER0_CH2_ON", "SPI1_SCK", "ADC_IN9"],
+      "source_pages": [15, 36, 40, 41],
+      "notes": "AF0=TIMER13_CH0; AF1=TIMER2_CH3; AF2=TIMER0_CH2_ON; AF6=SPI1_SCK(F8)."
+    },
+    "15": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [15, 36, 43, 51],
+      "notes": "DIGITAL GROUND; TSSOP20 HAS NO SEPARATE VSSA PIN."
+    },
+    "16": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [15, 36, 43, 51],
+      "notes": "1.8 V TO 3.6 V DIGITAL SUPPLY."
+    },
+    "17": {
+      "name": "PA9(PA11)",
+      "kind": "gpio",
+      "functions": ["TIMER14_BRKIN", "USART0_TX", "TIMER0_CH1", "I2C0_SCL", "CK_OUT", "EVENTOUT", "USART0_CTS", "TIMER0_CH3", "I2C0_SMBA", "I2C1_SCL", "SPI1_IO2", "CMP_OUT"],
+      "source_pages": [15, 36, 39, 41],
+      "notes": "5VT. PA9 AF0=TIMER14_BRKIN(F8), AF1=USART0_TX, AF2=TIMER0_CH1, AF4=I2C0_SCL, AF5=CK_OUT. SYSCFG_CFG0 CAN REMAP THIS PAD TO PA11 WITH THE PA11 AF SET; I2C1_SCL/SPI1_IO2 REQUIRE F8."
+    },
+    "18": {
+      "name": "PA10(PA12)",
+      "kind": "gpio",
+      "functions": ["TIMER16_BRKIN", "USART0_RX", "TIMER0_CH2", "I2C0_SDA", "EVENTOUT", "USART0_RTS", "USART0_DE", "TIMER0_ETI", "I2C0_TXFRAME", "I2C1_SDA", "SPI1_IO3"],
+      "source_pages": [15, 36, 39, 41],
+      "notes": "5VT. PA10 AF0=TIMER16_BRKIN, AF1=USART0_RX, AF2=TIMER0_CH2, AF4=I2C0_SDA. SYSCFG_CFG0 CAN REMAP THIS PAD TO PA12 WITH THE PA12 AF SET; I2C1_SDA/SPI1_IO3 REQUIRE F8."
+    },
+    "19": {
+      "name": "PA13",
+      "kind": "gpio",
+      "functions": ["SWDIO", "IFRP_OUT", "SPI1_MISO"],
+      "source_pages": [15, 36, 39, 41, 48, 49],
+      "notes": "5VT. DEFAULT PA13/SWDIO; AF0=SWDIO, AF1=IFRP_OUT, AF6=SPI1_MISO(F8)."
+    },
+    "20": {
+      "name": "PA14",
+      "kind": "gpio",
+      "functions": ["SWCLK", "USART0_TX", "USART1_TX", "SPI1_MOSI"],
+      "source_pages": [15, 36, 39, 41, 48, 49],
+      "notes": "5VT. DEFAULT PA14/SWCLK; AF0=SWCLK, AF1=USART0_TX(F4) OR USART1_TX(F6/F8), AF6=SPI1_MOSI(F8)."
+    }
+  },
+  "metadata": {
+    "csv_label": "GD32E230FX",
+    "package_code": "P",
+    "package_orientation": "TOP VIEW, PIN 1 AT UPPER LEFT IN DATASHEET FIGURE 2-8",
+    "extraction_method": "MANUAL NORMALIZATION FROM VISUALLY VERIFIED PACKAGE DIAGRAM, PACKAGE-SPECIFIC PIN TABLE, AND AF TABLES",
+    "scope": "TSSOP20 FAMILY-LEVEL SUPERSET FOR F4/F6/F8; PER-DENSITY AVAILABILITY IS RECORDED IN NOTES",
+    "ordering_codes": ["GD32E230F4P6TR", "GD32E230F4P7TR", "GD32E230F6P6TR", "GD32E230F6P7TR", "GD32E230F8P6TR", "GD32E230F8P7TR"]
+  }
+}

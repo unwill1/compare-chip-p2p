@@ -1,0 +1,3275 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "STMicroelectronics",
+    "part_number": "STM32H725xE/G",
+    "document": "DS13311",
+    "revision": "5"
+  },
+  "package": {
+    "name": "BGA176+25",
+    "nominal_ball_count": 176,
+    "extra_ground_ball_count": 25,
+    "body_mm": [
+      10.0,
+      10.0
+    ],
+    "pitch_mm": 0.65
+  },
+  "balls": {
+    "A1": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "A2": {
+      "name": "PB8",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D6",
+        "DFSDM1_CKIN7",
+        "ETH_MII_TXD3",
+        "EVENTOUT",
+        "FDCAN1_RX",
+        "I2C1_SCL",
+        "I2C4_SCL",
+        "LCD_B6",
+        "PSSI_D6",
+        "SDMMC1_CKIN",
+        "SDMMC1_D4",
+        "SDMMC2_D4",
+        "TIM16_CH1",
+        "TIM4_CH3",
+        "UART4_RX"
+      ],
+      "source_pages": [
+        61,
+        91
+      ]
+    },
+    "A3": {
+      "name": "VDDLDO",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "A4": {
+      "name": "VCAP",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "A5": {
+      "name": "PB6",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "CEC",
+        "DCMI_D5",
+        "DFSDM1_DATIN5",
+        "EVENTOUT",
+        "FDCAN2_TX",
+        "FMC_SDNE1",
+        "I2C1_SCL",
+        "I2C4_SCL",
+        "LPUART1_TX",
+        "OCTOSPIM_P1_NCS",
+        "PSSI_D5",
+        "TIM16_CH1N",
+        "TIM4_CH1",
+        "UART5_TX",
+        "USART1_TX"
+      ],
+      "source_pages": [
+        61,
+        90
+      ]
+    },
+    "A6": {
+      "name": "PB3",
+      "kind": "gpio",
+      "functions": [
+        "CRS_SYNC",
+        "EVENTOUT",
+        "I2S1_CK",
+        "I2S3_CK",
+        "I2S6_CK",
+        "JTDO",
+        "SDMMC2_D2",
+        "SPI1_SCK",
+        "SPI3_SCK",
+        "SPI6_SCK",
+        "TIM24_ETR",
+        "TIM2_CH2",
+        "TRACESWO",
+        "UART7_RX"
+      ],
+      "source_pages": [
+        61,
+        89
+      ]
+    },
+    "A7": {
+      "name": "PG11",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D3",
+        "ETH",
+        "ETH_MII_TX_EN",
+        "EVENTOUT",
+        "I2S1_CK",
+        "LCD_B3",
+        "LPTIM1_IN2",
+        "OCTOSPIM_P2_IO7",
+        "PSSI_D3",
+        "RMII_TX_EN",
+        "SDMMC2_D2",
+        "SPDIFRX1_IN1",
+        "SPI1_SCK",
+        "USART10_RX"
+      ],
+      "source_pages": [
+        61,
+        88
+      ]
+    },
+    "A8": {
+      "name": "PG9",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_VSYNC",
+        "DY",
+        "EVENTOUT",
+        "FDCAN3_TX",
+        "FMC_NCE",
+        "FMC_NE2",
+        "I2S1_SDI",
+        "OCTOSPIM_P1_IO6",
+        "PSSI_R",
+        "SAI4_FS_B",
+        "SDMMC2_D0",
+        "SPDIFRX1_IN4",
+        "SPI1_MISO",
+        "USART6_RX"
+      ],
+      "source_pages": [
+        61,
+        87
+      ]
+    },
+    "A9": {
+      "name": "PD3",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D5",
+        "DFSDM1_CKOUT",
+        "EVENTOUT",
+        "FMC_CLK",
+        "I2S2_CK",
+        "LCD_G7",
+        "NSS",
+        "PSSI_D5",
+        "SPI2_SCK",
+        "USART2",
+        "USART2_CTS"
+      ],
+      "source_pages": [
+        61,
+        86
+      ]
+    },
+    "A10": {
+      "name": "PD1",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DFSDM1_DATIN6",
+        "EVENTOUT",
+        "FDCAN1_TX",
+        "FMC_AD3",
+        "FMC_D3",
+        "UART4_TX"
+      ],
+      "source_pages": [
+        61,
+        86
+      ]
+    },
+    "A11": {
+      "name": "PA15",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "CEC",
+        "E",
+        "EVENTOUT",
+        "I2S1_WS",
+        "I2S3",
+        "I2S6_WS",
+        "JTDI",
+        "LCD_B6",
+        "LCD_R3",
+        "SPI1_NSS",
+        "SPI3_NSS",
+        "SPI6_NSS",
+        "TIM2_CH1",
+        "TIM2_ETR",
+        "UART4_D",
+        "UART4_RTS",
+        "UART7_TX",
+        "WS"
+      ],
+      "source_pages": [
+        61,
+        84
+      ]
+    },
+    "A12": {
+      "name": "PA14",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "JTCK",
+        "SWCLK"
+      ],
+      "source_pages": [
+        61,
+        84
+      ]
+    },
+    "A13": {
+      "name": "VDDLDO",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "A14": {
+      "name": "VCAP",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "A15": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "B1": {
+      "name": "PE4",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D4",
+        "DFSDM1_DATIN3",
+        "EVENTOUT",
+        "FMC_A20",
+        "LCD_B0",
+        "PSSI_D4",
+        "SAI1_D2",
+        "SAI1_FS_A",
+        "SAI4_D2",
+        "SAI4_FS_A",
+        "SPI4_NSS",
+        "TIM15_CH1N",
+        "TRACED1"
+      ],
+      "source_pages": [
+        61,
+        63
+      ]
+    },
+    "B2": {
+      "name": "PE3",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A19",
+        "SAI1_SD_B",
+        "SAI4_SD_B",
+        "TIM15_BKIN",
+        "TRACED0",
+        "USART10_TX"
+      ],
+      "source_pages": [
+        61,
+        63
+      ]
+    },
+    "B3": {
+      "name": "PB9",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D7",
+        "DFSDM1_DATIN7",
+        "EVENTOUT",
+        "FDCAN1_TX",
+        "I2C1_SDA",
+        "I2C4_SDA",
+        "I2C4_SMBA",
+        "I2S2_WS",
+        "LCD_B7",
+        "PSSI_D7",
+        "SDMMC1_CDIR",
+        "SDMMC1_D5",
+        "SDMMC2_D5",
+        "SPI2_NSS",
+        "TIM17_CH1",
+        "TIM4_CH4",
+        "UART4_TX"
+      ],
+      "source_pages": [
+        61,
+        91
+      ]
+    },
+    "B4": {
+      "name": "PE0",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D2",
+        "EVENTOUT",
+        "FMC_NBL0",
+        "LCD_R0",
+        "LPTIM1_ETR",
+        "LPTIM2_ETR",
+        "PSSI_D2",
+        "SAI4_MCLK_A",
+        "TIM4_ETR",
+        "UART8_RX"
+      ],
+      "source_pages": [
+        61,
+        91
+      ]
+    },
+    "B5": {
+      "name": "PB7",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_VSYNC",
+        "DFSDM1_CKIN5",
+        "DY",
+        "EVENTOUT",
+        "FMC_NL",
+        "I2C1_SDA",
+        "I2C4_SDA",
+        "LPUART1_RX",
+        "PSSI_R",
+        "PVD_IN",
+        "TIM17_CH1N",
+        "TIM4_CH2",
+        "USART1_RX"
+      ],
+      "source_pages": [
+        61,
+        90
+      ]
+    },
+    "B6": {
+      "name": "PB4",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "I2S1_SDI",
+        "I2S2_WS",
+        "I2S3_SDI",
+        "I2S6_SDI",
+        "NJTRST",
+        "SDMMC2_D3",
+        "SPI1_MISO",
+        "SPI2_NSS",
+        "SPI3_MISO",
+        "SPI6_MISO",
+        "TIM16_BKIN",
+        "TIM3_CH1",
+        "UART7_TX"
+      ],
+      "source_pages": [
+        61,
+        89
+      ]
+    },
+    "B7": {
+      "name": "PG13",
+      "kind": "gpio",
+      "functions": [
+        "ETH_MII_TXD0",
+        "ETH_R",
+        "EVENTOUT",
+        "FMC_A24",
+        "I2S6_CK",
+        "LCD_R0",
+        "LPTIM1_OUT",
+        "MII_TXD0",
+        "NSS",
+        "SDMMC2_D6",
+        "SPI6_SCK",
+        "TIM23_CH2",
+        "TRACED0",
+        "USART",
+        "USART10_CTS",
+        "USART6",
+        "USART6_CTS"
+      ],
+      "source_pages": [
+        61,
+        88
+      ]
+    },
+    "B8": {
+      "name": "PD7",
+      "kind": "gpio",
+      "functions": [
+        "DFSDM1_CKIN1",
+        "DFSDM1_DATIN4",
+        "EVENTOUT",
+        "FMC_NE1",
+        "I2S1_SDO",
+        "OCTOSPIM_P1_IO7",
+        "SDMMC2_CMD",
+        "SPDIFRX1_IN1",
+        "SPI1_MOSI",
+        "USART2_CK"
+      ],
+      "source_pages": [
+        61,
+        87
+      ]
+    },
+    "B9": {
+      "name": "PD5",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_NWE",
+        "OCTOSPIM_P1_IO5",
+        "USART2_TX"
+      ],
+      "source_pages": [
+        61,
+        86
+      ]
+    },
+    "B10": {
+      "name": "PD2",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D11",
+        "EVENTOUT",
+        "FMC_AD7",
+        "FMC_D7",
+        "LCD_B2",
+        "LCD_B7",
+        "PSSI_D11",
+        "SDMMC1_CMD",
+        "TIM15_BKIN",
+        "TIM3_ETR",
+        "TRACED2",
+        "UART5_RX"
+      ],
+      "source_pages": [
+        61,
+        86
+      ]
+    },
+    "B11": {
+      "name": "PC12",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D9",
+        "EVENTOUT",
+        "FMC_AD6",
+        "FMC_D6",
+        "I2C5_SMBA",
+        "I2S3",
+        "I2S6_CK",
+        "LCD_R6",
+        "PSSI_D9",
+        "SDMMC1_CK",
+        "SDO",
+        "SPI3_MOSI",
+        "SPI6_SCK",
+        "TIM15_CH1",
+        "TRACED3",
+        "UART5_TX",
+        "USART3_CK"
+      ],
+      "source_pages": [
+        61,
+        85
+      ]
+    },
+    "B12": {
+      "name": "PH14",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D4",
+        "EVENTOUT",
+        "FDCAN1_RX",
+        "FMC_D22",
+        "LCD_G3",
+        "PSSI_D4",
+        "TIM8_CH2N",
+        "UART4_RX"
+      ],
+      "source_pages": [
+        61,
+        84
+      ]
+    },
+    "B13": {
+      "name": "PA13",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "JTMS",
+        "SWDIO"
+      ],
+      "source_pages": [
+        61,
+        83
+      ]
+    },
+    "B14": {
+      "name": "PA8",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "EVENTOUT",
+        "I2C3_SCL",
+        "I2C5_SCL",
+        "LCD_B3",
+        "LCD_R6",
+        "MCO1",
+        "OTG_HS_SOF",
+        "TIM1_CH1",
+        "TIM8_BKIN2",
+        "TIM8_BKIN2_COMP12",
+        "UART7_RX",
+        "USART1_CK"
+      ],
+      "source_pages": [
+        61,
+        82
+      ]
+    },
+    "B15": {
+      "name": "PA12",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DE",
+        "EVENTOUT",
+        "FDCAN1_TX",
+        "I2S2_CK",
+        "LCD_R5",
+        "LPUAR",
+        "LPUART1_RTS",
+        "OTG_HS_DP",
+        "SAI4_FS_B",
+        "SPI2_SCK",
+        "T1_DE",
+        "TIM1_BKIN2",
+        "TIM1_ETR",
+        "UART4_TX",
+        "USART1",
+        "USART1_RTS"
+      ],
+      "source_pages": [
+        61,
+        83
+      ]
+    },
+    "C1": {
+      "name": "PC13",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "RTC_TAMP1",
+        "RTC_TS",
+        "WKUP4"
+      ],
+      "source_pages": [
+        61,
+        64
+      ]
+    },
+    "C2": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "C3": {
+      "name": "PE2",
+      "kind": "gpio",
+      "functions": [
+        "ETH_MII_TXD3",
+        "EVENTOUT",
+        "FMC_A23",
+        "OCTOSPIM_P1_IO2",
+        "SAI1_CK1",
+        "SAI1_MCLK_A",
+        "SAI4_CK1",
+        "SAI4_MCLK_A",
+        "SPI4_SCK",
+        "TRACECLK",
+        "USART10_RX"
+      ],
+      "source_pages": [
+        61,
+        63
+      ]
+    },
+    "C4": {
+      "name": "PE1",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D3",
+        "EVENTOUT",
+        "FMC_NBL1",
+        "LCD_R6",
+        "LPTIM1_IN2",
+        "PSSI_D3",
+        "UART8_TX"
+      ],
+      "source_pages": [
+        61,
+        91
+      ]
+    },
+    "C5": {
+      "name": "BOOT0",
+      "kind": "boot",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "C6": {
+      "name": "PB5",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D10",
+        "ETH_PPS_OUT",
+        "EVENTOUT",
+        "FDCAN2_RX",
+        "FMC_SDCKE1",
+        "I2C1_SMBA",
+        "I2C4_SMBA",
+        "I2S1_SDO",
+        "I2S3_SDO",
+        "I2S6_SDO",
+        "LCD_B5",
+        "OTG_HS_ULPI_D7",
+        "PSSI_D10",
+        "SPI1_MOSI",
+        "SPI3_MOSI",
+        "SPI6_MOSI",
+        "TIM17_BKIN",
+        "TIM3_CH2",
+        "UART5_RX"
+      ],
+      "source_pages": [
+        61,
+        90
+      ]
+    },
+    "C7": {
+      "name": "PG14",
+      "kind": "gpio",
+      "functions": [
+        "DE",
+        "ETH_MII_TXD1",
+        "ETH_R",
+        "EVENTOUT",
+        "FMC_A25",
+        "I2S6_SDO",
+        "LCD_B0",
+        "LPTIM1_ETR",
+        "MII_TXD1",
+        "OCTOSPIM_P1_IO7",
+        "SDMMC2_D7",
+        "SPI6_MOSI",
+        "TIM23_CH3",
+        "TRACED1",
+        "USART",
+        "USART10_RTS",
+        "USART6_TX"
+      ],
+      "source_pages": [
+        61,
+        89
+      ]
+    },
+    "C8": {
+      "name": "PG10",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D2",
+        "EVENTOUT",
+        "FDCAN3_RX",
+        "FMC_NE3",
+        "I2S1_WS",
+        "LCD_B2",
+        "LCD_G3",
+        "OCTOSPIM_P2_IO6",
+        "PSSI_D2",
+        "SAI4_SD_B",
+        "SDMMC2_D1",
+        "SPI1_NSS"
+      ],
+      "source_pages": [
+        61,
+        87
+      ]
+    },
+    "C9": {
+      "name": "PD4",
+      "kind": "gpio",
+      "functions": [
+        "DE",
+        "EVENTOUT",
+        "FMC_NOE",
+        "OCTOSPIM_P1_IO4",
+        "USART2",
+        "USART2_RTS"
+      ],
+      "source_pages": [
+        61,
+        86
+      ]
+    },
+    "C10": {
+      "name": "PD0",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DFSDM1_CKIN6",
+        "EVENTOUT",
+        "FDCAN1_RX",
+        "FMC_AD2",
+        "FMC_D2",
+        "LCD_B1",
+        "UART4_RX",
+        "UART9_CTS"
+      ],
+      "source_pages": [
+        61,
+        85
+      ]
+    },
+    "C11": {
+      "name": "PC11",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D4",
+        "DFSDM1_DATIN5",
+        "EVENTOUT",
+        "I2C5_SCL",
+        "I2S3",
+        "LCD_B4",
+        "OCTOSPIM_P1_NCS",
+        "PSSI_D4",
+        "SDI",
+        "SDMMC1_D3",
+        "SPI3_MISO",
+        "UART4_RX",
+        "USART3_RX"
+      ],
+      "source_pages": [
+        61,
+        85
+      ]
+    },
+    "C12": {
+      "name": "PC10",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "CK",
+        "DCMI_D8",
+        "DFSDM1_CKIN5",
+        "EVENTOUT",
+        "I2C5_SDA",
+        "I2S3",
+        "LCD_B1",
+        "LCD_R2",
+        "OCTOSPIM_P1_IO1",
+        "PSSI_D8",
+        "SDMMC1_D2",
+        "SPI3_SCK",
+        "SWPMI_RX",
+        "UART4_TX",
+        "USART3_TX"
+      ],
+      "source_pages": [
+        61,
+        85
+      ]
+    },
+    "C13": {
+      "name": "PH13",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "EVENTOUT",
+        "FDCAN1_TX",
+        "FMC_D21",
+        "LCD_G2",
+        "TIM8_CH1N",
+        "UART4_TX"
+      ],
+      "source_pages": [
+        61,
+        84
+      ]
+    },
+    "C14": {
+      "name": "PA10",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D1",
+        "EVENTOUT",
+        "LCD_B1",
+        "LCD_B4",
+        "LPUART1_RX",
+        "MDIOS_MDIO",
+        "OTG_HS_ID",
+        "PSSI_D1",
+        "TIM1_CH3",
+        "USART1_RX"
+      ],
+      "source_pages": [
+        61,
+        83
+      ]
+    },
+    "C15": {
+      "name": "PA11",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "EVENTOUT",
+        "FDCAN1_RX",
+        "I2S2_WS",
+        "LCD_R4",
+        "LPUART1_CTS",
+        "NSS",
+        "OTG_HS_DM",
+        "SPI2_NSS",
+        "TIM1_CH4",
+        "UART4_RX",
+        "USART1",
+        "USART1_CTS"
+      ],
+      "source_pages": [
+        61,
+        83
+      ]
+    },
+    "D1": {
+      "name": "PC15-OSC32_OUT",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "OSC32_OUT"
+      ],
+      "source_pages": [
+        61,
+        64
+      ]
+    },
+    "D2": {
+      "name": "PC14-OSC32_IN",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "OSC32_IN"
+      ],
+      "source_pages": [
+        61,
+        64
+      ]
+    },
+    "D3": {
+      "name": "PE5",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D6",
+        "DFSDM1_CKIN3",
+        "EVENTOUT",
+        "FMC_A21",
+        "LCD_G0",
+        "PSSI_D6",
+        "SAI1_CK2",
+        "SAI1_SCK_A",
+        "SAI4_CK2",
+        "SAI4_SCK_A",
+        "SPI4_MISO",
+        "TIM15_CH1",
+        "TRACED2"
+      ],
+      "source_pages": [
+        61,
+        63
+      ]
+    },
+    "D4": {
+      "name": "PDR_ON",
+      "kind": "special",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "D5": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "D6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "D7": {
+      "name": "PG15",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D13",
+        "EVENTOUT",
+        "FMC_NCAS",
+        "NSS",
+        "OCTOSPIM_P2_DQS",
+        "PSSI_D13",
+        "USART10_CK",
+        "USART6",
+        "USART6_CTS"
+      ],
+      "source_pages": [
+        61,
+        89
+      ]
+    },
+    "D8": {
+      "name": "PG12",
+      "kind": "gpio",
+      "functions": [
+        "DE",
+        "ETH_MII_TXD1",
+        "ETH_R",
+        "EVENTOUT",
+        "FMC_NE4",
+        "I2S6_SDI",
+        "LCD_B1",
+        "LCD_B4",
+        "LPTIM1_IN1",
+        "MII_TXD1",
+        "OCTOSPIM_P2_NCS",
+        "SDMMC2_D3",
+        "SPDIFRX1_IN2",
+        "SPI6_MISO",
+        "TIM23_CH1",
+        "USART10_TX",
+        "USART6",
+        "USART6_RTS"
+      ],
+      "source_pages": [
+        61,
+        88
+      ]
+    },
+    "D9": {
+      "name": "PD6",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D10",
+        "DFSDM1_CKIN4",
+        "DFSDM1_DATIN1",
+        "EVENTOUT",
+        "FMC_NWAIT",
+        "I2S3_SDO",
+        "LCD_B2",
+        "OCTOSPIM_P1_IO6",
+        "PSSI_D10",
+        "SAI1_D1",
+        "SAI1_SD_A",
+        "SAI4_D1",
+        "SAI4_SD_A",
+        "SDMMC2_CK",
+        "SPI3_MOSI",
+        "USART2_RX"
+      ],
+      "source_pages": [
+        61,
+        87
+      ]
+    },
+    "D10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "D11": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "D12": {
+      "name": "PH15",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D11",
+        "EVENTOUT",
+        "FMC_D23",
+        "LCD_G4",
+        "PSSI_D11",
+        "TIM8_CH3N"
+      ],
+      "source_pages": [
+        61,
+        84
+      ]
+    },
+    "D13": {
+      "name": "PA9",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D0",
+        "ETH_TX_ER",
+        "EVENTOUT",
+        "I2C3_SMBA",
+        "I2C5_SMBA",
+        "I2S2_CK",
+        "LCD_R5",
+        "LPUART1_TX",
+        "OTG_HS",
+        "PSSI_D0",
+        "SPI2_SCK",
+        "TIM1_CH2",
+        "USART1_TX",
+        "VBUS"
+      ],
+      "source_pages": [
+        61,
+        83
+      ]
+    },
+    "D14": {
+      "name": "PC8",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D2",
+        "E",
+        "EVENTOUT",
+        "FMC_INT",
+        "FMC_NCE",
+        "FMC_NE2",
+        "PSSI_D2",
+        "SDMMC1_D0",
+        "SWPMI_RX",
+        "TIM3_CH3",
+        "TIM8_CH3",
+        "TRACED1",
+        "UART5_D",
+        "UART5_RTS",
+        "USART6_CK"
+      ],
+      "source_pages": [
+        61,
+        82
+      ]
+    },
+    "D15": {
+      "name": "PC7",
+      "kind": "gpio",
+      "functions": [
+        "DBTRGIO",
+        "DCMI_D1",
+        "DFSDM1_DATIN3",
+        "EVENTOUT",
+        "FMC_NE1",
+        "I2S3_MCK",
+        "LCD_G6",
+        "PSSI_D1",
+        "SDMMC1_D123DIR",
+        "SDMMC1_D7",
+        "SDMMC2_D7",
+        "SWPMI_TX",
+        "TIM3_CH2",
+        "TIM8_CH2",
+        "USART6_RX"
+      ],
+      "source_pages": [
+        61,
+        81
+      ]
+    },
+    "E1": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "E2": {
+      "name": "VBAT",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "E3": {
+      "name": "PE6",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D7",
+        "EVENTOUT",
+        "FMC_A22",
+        "LCD_G1",
+        "PSSI_D7",
+        "SAI1_D1",
+        "SAI1_SD_A",
+        "SAI4_D1",
+        "SAI4_MCLK_B",
+        "SAI4_SD_A",
+        "SPI4_MOSI",
+        "TIM15_CH2",
+        "TIM1_BKIN2",
+        "TIM1_BKIN2_COMP12",
+        "TRACED3"
+      ],
+      "source_pages": [
+        61,
+        64
+      ]
+    },
+    "E4": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "E12": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "E13": {
+      "name": "PC9",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DCMI_D3",
+        "EVENTOUT",
+        "I2C3_SDA",
+        "I2C5_SDA",
+        "I2S_CKIN",
+        "LCD_B2",
+        "LCD_G3",
+        "MCO2",
+        "OCTOSPIM_P1_IO0",
+        "PSSI_D3",
+        "SDMMC1_D1",
+        "SWPMI_SUSPEND",
+        "TIM3_CH4",
+        "TIM8_CH4",
+        "UART5_CTS"
+      ],
+      "source_pages": [
+        61,
+        82
+      ]
+    },
+    "E14": {
+      "name": "PC6",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D0",
+        "DFSDM1_CKIN3",
+        "EVENTOUT",
+        "FMC_NWAIT",
+        "I2S2_MCK",
+        "LCD_HSYNC",
+        "PSSI_D0",
+        "SDMMC1_D0DIR",
+        "SDMMC1_D6",
+        "SDMMC2_D6",
+        "SWPMI_IO",
+        "TIM3_CH1",
+        "TIM8_CH1",
+        "USART6_TX"
+      ],
+      "source_pages": [
+        61,
+        81
+      ]
+    },
+    "E15": {
+      "name": "VDD50USB",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F1": {
+      "name": "VLXSMPS",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F2": {
+      "name": "VSSSMPS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F3": {
+      "name": "PF1",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "EVENTOUT",
+        "FMC_A1",
+        "I2C2_SCL",
+        "I2C5_SCL",
+        "OCTOSPIM_P2_IO1",
+        "TIM23_CH2"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "F4": {
+      "name": "PF0",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "EVENTOUT",
+        "FMC_A0",
+        "I2C2_SDA",
+        "I2C5_SDA",
+        "OCTOSPIM_P2_IO0",
+        "TIM23_CH1"
+      ],
+      "source_pages": [
+        61,
+        64
+      ]
+    },
+    "F6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F7": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F8": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F9": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F12": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F13": {
+      "name": "VDD33USB",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "F14": {
+      "name": "PG6",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D12",
+        "EVENTOUT",
+        "FMC_NE3",
+        "LCD_R7",
+        "OCTOSPIM_P1_NCS",
+        "PSSI_D12",
+        "TIM17_BKIN"
+      ],
+      "source_pages": [
+        61,
+        80
+      ]
+    },
+    "F15": {
+      "name": "PG5",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A15",
+        "FMC_BA1",
+        "TIM1_ETR"
+      ],
+      "source_pages": [
+        61,
+        80
+      ]
+    },
+    "G1": {
+      "name": "VDDSMPS",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G2": {
+      "name": "VFBSMPS",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G3": {
+      "name": "PF2",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A2",
+        "I2C2_SMBA",
+        "I2C5_SMBA",
+        "OCTOSPIM_P2_IO2",
+        "TIM23_CH3"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "G4": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G7": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G8": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G9": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "G12": {
+      "name": "PG8",
+      "kind": "gpio",
+      "functions": [
+        "DE",
+        "ETH_PPS_OUT",
+        "EVENTOUT",
+        "FMC_SDCLK",
+        "I2S6_WS",
+        "LCD_G7",
+        "SPDIFRX1_IN3",
+        "SPI6_NSS",
+        "TIM8_ETR",
+        "USART6",
+        "USART6_RTS"
+      ],
+      "source_pages": [
+        61,
+        81
+      ]
+    },
+    "G13": {
+      "name": "PG7",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D13",
+        "EVENTOUT",
+        "FMC_INT",
+        "LCD_CLK",
+        "OCTOSPIM_P2_DQS",
+        "PSSI_D13",
+        "SAI1_MCLK_A",
+        "USART6_CK"
+      ],
+      "source_pages": [
+        61,
+        80
+      ]
+    },
+    "G14": {
+      "name": "PG4",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A14",
+        "FMC_BA0",
+        "TIM1_BKIN2",
+        "TIM1_BKIN2_COMP12"
+      ],
+      "source_pages": [
+        61,
+        80
+      ]
+    },
+    "G15": {
+      "name": "PG2",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A12",
+        "TIM24_ETR",
+        "TIM8_BKIN",
+        "TIM8_BKIN_COMP12"
+      ],
+      "source_pages": [
+        61,
+        80
+      ]
+    },
+    "H1": {
+      "name": "PF6",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN4",
+        "ADC3_INP8",
+        "EVENTOUT",
+        "FDCAN3_RX",
+        "OCTOSPIM_P1_IO3",
+        "SAI1_SD_B",
+        "SAI4_SD_B",
+        "SPI5_NSS",
+        "TIM16_CH1",
+        "TIM23_CH1",
+        "UART7_RX"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "H2": {
+      "name": "PF4",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN5",
+        "ADC3_INP9",
+        "EVENTOUT",
+        "FMC_A4",
+        "OCTOSPIM_P2_CLK"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "H3": {
+      "name": "PF5",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INP4",
+        "EVENTOUT",
+        "FMC_A5",
+        "OCTOSPIM_P2_NCLK"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "H4": {
+      "name": "PF3",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INP5",
+        "EVENTOUT",
+        "FMC_A3",
+        "OCTOSPIM_P2_IO3",
+        "TIM23_CH4"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "H6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "H7": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "H8": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "H9": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "H10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "H12": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "H13": {
+      "name": "PG3",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A13",
+        "TIM23_ETR",
+        "TIM8_BKIN2",
+        "TIM8_BKIN2_COMP12"
+      ],
+      "source_pages": [
+        61,
+        80
+      ]
+    },
+    "H14": {
+      "name": "PD14",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_AD0",
+        "FMC_D0",
+        "TIM4_CH3",
+        "UART8_CTS",
+        "UART9_RX"
+      ],
+      "source_pages": [
+        61,
+        79
+      ]
+    },
+    "H15": {
+      "name": "PD13",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D13",
+        "E",
+        "EVENTOUT",
+        "FDCAN3_TX",
+        "FMC_A18",
+        "I2C4_SDA",
+        "LPTIM1_OUT",
+        "OCTOSPIM_P1_IO3",
+        "PSSI_D13",
+        "SAI4_SCK_A",
+        "TIM4_CH2",
+        "UART9_D",
+        "UART9_RTS"
+      ],
+      "source_pages": [
+        61,
+        78
+      ]
+    },
+    "J1": {
+      "name": "PH0-OSC_IN",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "OSC_IN"
+      ],
+      "source_pages": [
+        61,
+        66
+      ]
+    },
+    "J2": {
+      "name": "PF8",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN3",
+        "ADC3_INP7",
+        "E",
+        "EVENTOUT",
+        "OCTOSPIM_P1_IO0",
+        "SAI1_SCK_B",
+        "SAI4_SCK_B",
+        "SPI5_MISO",
+        "TIM13_CH1",
+        "TIM16_CH1N",
+        "TIM23_CH3",
+        "UART7_D",
+        "UART7_RTS"
+      ],
+      "source_pages": [
+        61,
+        66
+      ]
+    },
+    "J3": {
+      "name": "PF7",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INP3",
+        "EVENTOUT",
+        "FDCAN3_TX",
+        "OCTOSPIM_P1_IO2",
+        "SAI1_MCLK_B",
+        "SAI4_MCLK_B",
+        "SPI5_SCK",
+        "TIM17_CH1",
+        "TIM23_CH2",
+        "UART7_TX"
+      ],
+      "source_pages": [
+        61,
+        65
+      ]
+    },
+    "J4": {
+      "name": "PF9",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INP2",
+        "EVENTOUT",
+        "OCTOSPIM_P1_IO1",
+        "SAI1_FS_B",
+        "SAI4_FS_B",
+        "SPI5_MOSI",
+        "TIM14_CH1",
+        "TIM17_CH1N",
+        "TIM23_CH4",
+        "UART7_CTS"
+      ],
+      "source_pages": [
+        61,
+        66
+      ]
+    },
+    "J6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "J7": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "J8": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "J9": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "J10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "J12": {
+      "name": "PD15",
+      "kind": "gpio",
+      "functions": [
+        "E",
+        "EVENTOUT",
+        "FMC_AD1",
+        "FMC_D1",
+        "TIM4_CH4",
+        "UART8_D",
+        "UART8_RTS",
+        "UART9_TX"
+      ],
+      "source_pages": [
+        61,
+        79
+      ]
+    },
+    "J13": {
+      "name": "PD11",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A16",
+        "FMC_CLE",
+        "I2C4_SMBA",
+        "LPTIM2_IN2",
+        "NSS",
+        "OCTOSPIM_P1_IO0",
+        "SAI4_SD_A",
+        "USART3",
+        "USART3_CTS"
+      ],
+      "source_pages": [
+        61,
+        78
+      ]
+    },
+    "J14": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "J15": {
+      "name": "PD12",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D12",
+        "DE",
+        "EVENTOUT",
+        "FDCAN3_RX",
+        "FMC_A17",
+        "FMC_ALE",
+        "I2C4_SCL",
+        "LPTIM1_IN1",
+        "LPTIM2_IN1",
+        "OCTOSPIM_P1_IO1",
+        "PSSI_D12",
+        "SAI4_FS_A",
+        "TIM4_CH1",
+        "USART3",
+        "USART3_RTS"
+      ],
+      "source_pages": [
+        61,
+        78
+      ]
+    },
+    "K1": {
+      "name": "PH1-OSC_OUT",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "OSC_OUT"
+      ],
+      "source_pages": [
+        61,
+        66
+      ]
+    },
+    "K2": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K3": {
+      "name": "PF10",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN2",
+        "ADC3_INP6",
+        "DCMI_D11",
+        "EVENTOUT",
+        "LCD_DE",
+        "OCTOSPIM_P1_CLK",
+        "PSSI_D11",
+        "PSSI_D15",
+        "SAI1_D3",
+        "SAI4_D3",
+        "TIM16_BKIN"
+      ],
+      "source_pages": [
+        61,
+        66
+      ]
+    },
+    "K4": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K7": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K8": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K9": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K12": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "K13": {
+      "name": "PD9",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DFSDM1_DATIN3",
+        "EVENTOUT",
+        "FMC_AD14",
+        "FMC_D14",
+        "USART3_RX"
+      ],
+      "source_pages": [
+        61,
+        78
+      ]
+    },
+    "K14": {
+      "name": "PB15",
+      "kind": "gpio",
+      "functions": [
+        "DFSDM1_CKIN2",
+        "EVENTOUT",
+        "FMC_AD11",
+        "FMC_D11",
+        "I2S2_SDO",
+        "LCD_G7",
+        "RTC_REFIN",
+        "SDMMC2_D1",
+        "SPI2_MOSI",
+        "TIM12_CH2",
+        "TIM1_CH3N",
+        "TIM8_CH3N",
+        "UART4_CTS",
+        "USART1_RX"
+      ],
+      "source_pages": [
+        61,
+        77
+      ]
+    },
+    "K15": {
+      "name": "PB14",
+      "kind": "gpio",
+      "functions": [
+        "DE",
+        "DFSDM1_DATIN2",
+        "E",
+        "EVENTOUT",
+        "FMC_AD10",
+        "FMC_D10",
+        "I2S2_SDI",
+        "LCD_CLK",
+        "SDMMC2_D0",
+        "SPI2_MISO",
+        "TIM12_CH1",
+        "TIM1_CH2N",
+        "TIM8_CH2N",
+        "UART4_D",
+        "UART4_RTS",
+        "USART1_TX",
+        "USART3",
+        "USART3_RTS"
+      ],
+      "source_pages": [
+        61,
+        77
+      ]
+    },
+    "L1": {
+      "name": "NRST",
+      "kind": "reset",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "L2": {
+      "name": "PC0",
+      "kind": "gpio",
+      "functions": [
+        "ADC123_INP10",
+        "DFSDM1_CKIN0",
+        "DFSDM1_DATIN4",
+        "EVENTOUT",
+        "FMC_A25",
+        "FMC_AD12",
+        "FMC_D12",
+        "FMC_SDNWE",
+        "LCD_G2",
+        "LCD_R5",
+        "OTG_HS_ULPI_STP",
+        "SAI4_FS_B"
+      ],
+      "source_pages": [
+        61,
+        66
+      ]
+    },
+    "L3": {
+      "name": "PC1",
+      "kind": "gpio",
+      "functions": [
+        "ADC123_INN10",
+        "ADC123_INP11",
+        "DFSDM1_CKIN4",
+        "DFSDM1_DATIN0",
+        "ETH_MDC",
+        "EVENTOUT",
+        "I2S2_SDO",
+        "LCD_G5",
+        "MDIOS_MDC",
+        "OCTOSPIM_P1_IO4",
+        "RTC_TAMP3",
+        "SAI1_D1",
+        "SAI1_SD_A",
+        "SAI4_D1",
+        "SAI4_SD_A",
+        "SDMMC2_CK",
+        "SPI2_MOSI",
+        "TRACED0",
+        "WKUP6"
+      ],
+      "source_pages": [
+        61,
+        67
+      ]
+    },
+    "L4": {
+      "name": "VREF-",
+      "kind": "reference",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "L12": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "L13": {
+      "name": "PD10",
+      "kind": "gpio",
+      "functions": [
+        "DFSDM1_CKOUT",
+        "EVENTOUT",
+        "FMC_AD15",
+        "FMC_D15",
+        "LCD_B3",
+        "USART3_CK"
+      ],
+      "source_pages": [
+        61,
+        78
+      ]
+    },
+    "L14": {
+      "name": "PD8",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DFSDM1_CKIN3",
+        "EVENTOUT",
+        "FMC_AD13",
+        "FMC_D13",
+        "SPDIFRX1_IN2",
+        "USART3_TX"
+      ],
+      "source_pages": [
+        61,
+        77
+      ]
+    },
+    "L15": {
+      "name": "PB13",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D2",
+        "DFSDM1_CKIN1",
+        "ETH_MII_TXD1",
+        "ETH_R",
+        "EVENTOUT",
+        "FDCAN2_TX",
+        "I2S2_CK",
+        "LPTIM2_OUT",
+        "MII_TXD1",
+        "NSS",
+        "OCTOSPIM_P1_IO2",
+        "OTG_HS_ULPI_D6",
+        "PSSI_D2",
+        "SDMMC1_D0",
+        "SPI2_SCK",
+        "TIM1_CH1N",
+        "UART5_TX",
+        "USART3",
+        "USART3_CTS"
+      ],
+      "source_pages": [
+        61,
+        77
+      ]
+    },
+    "M1": {
+      "name": "PC2",
+      "kind": "gpio",
+      "functions": [
+        "ADC123_INN11",
+        "ADC123_INP12",
+        "DFSDM1_CKIN1",
+        "DFSDM1_CKOUT",
+        "ETH_MII_TXD2",
+        "EVENTOUT",
+        "FMC_SDNE0",
+        "I2S2_SDI",
+        "OCTOSPIM_P1_IO2",
+        "OCTOSPIM_P1_IO5",
+        "OTG_HS_ULPI_DIR",
+        "PWR_DEEPSLEEP",
+        "SPI2_MISO"
+      ],
+      "source_pages": [
+        61,
+        67
+      ]
+    },
+    "M2": {
+      "name": "PC3",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INN12",
+        "ADC12_INP13",
+        "DFSDM1_DATIN1",
+        "ETH_MII_TX_CLK",
+        "EVENTOUT",
+        "FMC_SDCKE0",
+        "I2S2_SDO",
+        "OCTOSPIM_P1_IO0",
+        "OCTOSPIM_P1_IO6",
+        "OTG_HS_ULPI_NXT",
+        "PWR_SLEEP",
+        "SPI2_MOSI"
+      ],
+      "source_pages": [
+        61,
+        67
+      ]
+    },
+    "M3": {
+      "name": "VREF+",
+      "kind": "reference",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "M4": {
+      "name": "VDDA",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "M5": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "M6": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "M7": {
+      "name": "PC5",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INN4",
+        "ADC12_INP8",
+        "COMP1_OUT",
+        "DFSDM1_DATIN2",
+        "ETH_MII_RXD1",
+        "ETH_R",
+        "EVENTOUT",
+        "FMC_SDCKE0",
+        "LCD_DE",
+        "MII_RXD1",
+        "OCTOSPIM_P1_DQS",
+        "OPAMP1_VINM",
+        "PSSI_D15",
+        "PWR_SLEEP",
+        "SAI1_D3",
+        "SAI4_D3",
+        "SPDIFRX1_IN4"
+      ],
+      "source_pages": [
+        61,
+        71
+      ]
+    },
+    "M8": {
+      "name": "PB1",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP5",
+        "COMP1_INM",
+        "DFSDM1_DATIN1",
+        "ETH_MII_RXD3",
+        "EVENTOUT",
+        "LCD_G0",
+        "LCD_R6",
+        "OCTOSPIM_P1_IO0",
+        "OTG_HS_ULPI_D2",
+        "TIM1_CH3N",
+        "TIM3_CH4",
+        "TIM8_CH3N"
+      ],
+      "source_pages": [
+        61,
+        72
+      ]
+    },
+    "M9": {
+      "name": "VDD",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "M10": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "M11": {
+      "name": "PH7",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D9",
+        "ETH_MII_RXD3",
+        "EVENTOUT",
+        "FMC_SDCKE1",
+        "I2C3_SCL",
+        "PSSI_D9",
+        "SPI5_MISO"
+      ],
+      "source_pages": [
+        61,
+        75
+      ]
+    },
+    "M12": {
+      "name": "PE14",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "EVENTOUT",
+        "FMC_AD11",
+        "FMC_D11",
+        "LCD_CLK",
+        "SAI4_MCLK_B",
+        "SPI4_MOSI",
+        "TIM1_CH4"
+      ],
+      "source_pages": [
+        61,
+        74
+      ]
+    },
+    "M13": {
+      "name": "PH11",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D2",
+        "EVENTOUT",
+        "FMC_D19",
+        "I2C4_SCL",
+        "LCD_R5",
+        "PSSI_D2",
+        "TIM5_CH2"
+      ],
+      "source_pages": [
+        61,
+        76
+      ]
+    },
+    "M14": {
+      "name": "PH9",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D0",
+        "EVENTOUT",
+        "FMC_D17",
+        "I2C3_SMBA",
+        "LCD_R3",
+        "PSSI_D0",
+        "TIM12_CH2"
+      ],
+      "source_pages": [
+        61,
+        76
+      ]
+    },
+    "M15": {
+      "name": "PB12",
+      "kind": "gpio",
+      "functions": [
+        "DFSDM1_DATIN1",
+        "ETH_MII_TXD0",
+        "ETH_R",
+        "EVENTOUT",
+        "FDCAN2_RX",
+        "I2C2_SMBA",
+        "I2S2_WS",
+        "MII_TXD0",
+        "OCTOSPIM_P1_IO0",
+        "OCTOSPIM_P1_NCLK",
+        "OTG_HS_ULPI_D5",
+        "SPI2_NSS",
+        "TIM1_BKIN",
+        "TIM1_BKIN_COMP12",
+        "UART5_RX",
+        "USART3_CK"
+      ],
+      "source_pages": [
+        61,
+        76
+      ]
+    },
+    "N1": {
+      "name": "PC2_C",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN1",
+        "ADC3_INP0"
+      ],
+      "source_pages": [
+        61,
+        67
+      ]
+    },
+    "N2": {
+      "name": "PC3_C",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INP1"
+      ],
+      "source_pages": [
+        61,
+        67
+      ]
+    },
+    "N3": {
+      "name": "VSSA",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "N4": {
+      "name": "PH2",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INP13",
+        "ETH_MII_CRS",
+        "EVENTOUT",
+        "FMC_SDCKE0",
+        "LCD_R0",
+        "LPTIM1_IN2",
+        "OCTOSPIM_P1_IO4",
+        "SAI4_SCK_B"
+      ],
+      "source_pages": [
+        61,
+        69
+      ]
+    },
+    "N5": {
+      "name": "PA3",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP15",
+        "BOOT",
+        "ETH_MII_COL",
+        "EVENTOUT",
+        "I2S6_MCK",
+        "LCD_B2",
+        "LCD_B5",
+        "LPTIM5_OUT",
+        "OCTOSPIM_P1_CLK",
+        "OCTOSPIM_P1_IO2",
+        "OTG_HS_ULPI_D0",
+        "TIM15_CH2",
+        "TIM2_CH4",
+        "TIM5_CH4",
+        "USART2_RX"
+      ],
+      "source_pages": [
+        61,
+        69
+      ]
+    },
+    "N6": {
+      "name": "PA7",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INN3",
+        "ADC12_INP7",
+        "BOOT",
+        "ETH",
+        "ETH_MII_RX_DV",
+        "EVENTOUT",
+        "FMC_SDNWE",
+        "I2S1",
+        "I2S6_SDO",
+        "LCD_VSYNC",
+        "OCTOSPIM_P1_IO2",
+        "OPAMP1_VINM",
+        "RMII_CRS_DV",
+        "SDO",
+        "SPI1_MOSI",
+        "SPI6_MOSI",
+        "TIM14_CH1",
+        "TIM1_CH1N",
+        "TIM3_CH2",
+        "TIM8_CH1N"
+      ],
+      "source_pages": [
+        61,
+        71
+      ]
+    },
+    "N7": {
+      "name": "PF11",
+      "kind": "gpio",
+      "functions": [
+        "ADC1_INP2",
+        "DCMI_D12",
+        "EVENTOUT",
+        "FMC_NRAS",
+        "OCTOSPIM_P1_NCLK",
+        "PSSI_D12",
+        "SAI4_SD_B",
+        "SPI5_MOSI",
+        "TIM24_CH1"
+      ],
+      "source_pages": [
+        61,
+        72
+      ]
+    },
+    "N8": {
+      "name": "PE8",
+      "kind": "gpio",
+      "functions": [
+        "COMP2_OUT",
+        "DFSDM1_CKIN2",
+        "EVENTOUT",
+        "FMC_AD5",
+        "FMC_D5",
+        "OCTOSPIM_P1_IO5",
+        "OPAMP2_VINM",
+        "TIM1_CH1N",
+        "UART7_TX"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "N9": {
+      "name": "PG1",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A11",
+        "OCTOSPIM_P2_IO5",
+        "OPAMP2_VINM",
+        "UART9_TX"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "N10": {
+      "name": "PF15",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A9",
+        "I2C4_SDA"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "N11": {
+      "name": "PF13",
+      "kind": "gpio",
+      "functions": [
+        "ADC2_INP2",
+        "DFSDM1_DATIN6",
+        "EVENTOUT",
+        "FMC_A7",
+        "I2C4_SMBA",
+        "TIM24_CH3"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "N12": {
+      "name": "PB10",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DFSDM1_DATIN7",
+        "ETH_MII_RX_ER",
+        "EVENTOUT",
+        "I2C2_SCL",
+        "I2S2_CK",
+        "LCD_G4",
+        "LPTIM2_IN1",
+        "OCTOSPIM_P1_NCS",
+        "OTG_HS_ULPI_D3",
+        "SPI2_SCK",
+        "TIM2_CH3",
+        "USART3_TX"
+      ],
+      "source_pages": [
+        61,
+        75
+      ]
+    },
+    "N13": {
+      "name": "PH8",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_HSYNC",
+        "E",
+        "EVENTOUT",
+        "FMC_D16",
+        "I2C3_SDA",
+        "LCD_R2",
+        "PSSI_D",
+        "TIM5_ETR"
+      ],
+      "source_pages": [
+        61,
+        76
+      ]
+    },
+    "N14": {
+      "name": "PH10",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D1",
+        "EVENTOUT",
+        "FMC_D18",
+        "I2C4_SMBA",
+        "LCD_R4",
+        "PSSI_D1",
+        "TIM5_CH1"
+      ],
+      "source_pages": [
+        61,
+        76
+      ]
+    },
+    "N15": {
+      "name": "PH12",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D3",
+        "EVENTOUT",
+        "FMC_D20",
+        "I2C4_SDA",
+        "LCD_R6",
+        "PSSI_D3",
+        "TIM5_CH3"
+      ],
+      "source_pages": [
+        61,
+        76
+      ]
+    },
+    "P1": {
+      "name": "PA0",
+      "kind": "gpio",
+      "functions": [
+        "ADC1_INP16",
+        "ETH_MII_CRS",
+        "EVENTOUT",
+        "FMC_A19",
+        "I2S6_WS",
+        "NSS",
+        "SAI4_SD_B",
+        "SDMMC2_CMD",
+        "SPI6_NSS",
+        "TIM15_BKIN",
+        "TIM2_CH1",
+        "TIM2_ETR",
+        "TIM5_CH1",
+        "TIM8_ETR",
+        "UART4_TX",
+        "USART2",
+        "USART2_CTS",
+        "WKUP1"
+      ],
+      "source_pages": [
+        61,
+        68
+      ]
+    },
+    "P2": {
+      "name": "PA1",
+      "kind": "gpio",
+      "functions": [
+        "ADC1_INN16",
+        "ADC1_INP17",
+        "DE",
+        "ETH",
+        "ETH_MII_RX_CLK",
+        "EVENTOUT",
+        "LCD_R2",
+        "LPTIM3_OUT",
+        "OCTOSPIM_P1_DQS",
+        "OCTOSPIM_P1_IO3",
+        "RMII_REF_CLK",
+        "SAI4_MCLK_B",
+        "TIM15_CH1N",
+        "TIM2_CH2",
+        "TIM5_CH2",
+        "UART4_RX",
+        "USART2",
+        "USART2_RTS"
+      ],
+      "source_pages": [
+        61,
+        68
+      ]
+    },
+    "P3": {
+      "name": "PA1_C",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP1"
+      ],
+      "source_pages": [
+        61,
+        68
+      ]
+    },
+    "P4": {
+      "name": "PH4",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN14",
+        "ADC3_INP15",
+        "EVENTOUT",
+        "I2C2_SCL",
+        "LCD_G4",
+        "LCD_G5",
+        "OTG_HS_ULPI_NXT",
+        "PSSI_D14"
+      ],
+      "source_pages": [
+        61,
+        69
+      ]
+    },
+    "P5": {
+      "name": "PA4",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP18",
+        "BOOT",
+        "D1PWREN",
+        "DAC1_OUT1",
+        "DCMI_HSYNC",
+        "E",
+        "EVENTOUT",
+        "FMC_AD8",
+        "FMC_D8",
+        "I2S1",
+        "I2S3_WS",
+        "I2S6_WS",
+        "LCD_VSYNC",
+        "PSSI_D",
+        "SPI1_NSS",
+        "SPI3_NSS",
+        "SPI6_NSS",
+        "TIM5_ETR",
+        "USART2_CK",
+        "WS"
+      ],
+      "source_pages": [
+        61,
+        70
+      ]
+    },
+    "P6": {
+      "name": "PA5",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INN18",
+        "ADC12_INP19",
+        "BOOT",
+        "CK",
+        "D2PWREN",
+        "DAC1_OUT2",
+        "EVENTOUT",
+        "FMC_AD9",
+        "FMC_D9",
+        "I2S1",
+        "I2S6_CK",
+        "LCD_R4",
+        "OTG_HS_ULPI_CK",
+        "PSSI_D14",
+        "SPI1_SCK",
+        "SPI6_SCK",
+        "TIM2_CH1",
+        "TIM2_ETR",
+        "TIM8_CH1N"
+      ],
+      "source_pages": [
+        61,
+        70
+      ]
+    },
+    "P7": {
+      "name": "PB2",
+      "kind": "gpio",
+      "functions": [
+        "COMP1_INP",
+        "DFSDM1_CKIN1",
+        "ETH_TX_ER",
+        "EVENTOUT",
+        "I2S3_SDO",
+        "OCTOSPIM_P1_CLK",
+        "OCTOSPIM_P1_DQS",
+        "RTC_OUT",
+        "SAI1_D1",
+        "SAI1_SD_A",
+        "SAI4_D1",
+        "SAI4_SD_A",
+        "SPI3_MOSI",
+        "TIM23_ETR"
+      ],
+      "source_pages": [
+        61,
+        72
+      ]
+    },
+    "P8": {
+      "name": "PG0",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_A10",
+        "OCTOSPIM_P2_IO4",
+        "UART9_RX"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "P9": {
+      "name": "PE7",
+      "kind": "gpio",
+      "functions": [
+        "COMP2_INM",
+        "DFSDM1_DATIN2",
+        "EVENTOUT",
+        "FMC_AD4",
+        "FMC_D4",
+        "OCTOSPIM_P1_IO4",
+        "OPAMP2",
+        "TIM1_ETR",
+        "UART7_RX",
+        "VOUT"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "P10": {
+      "name": "PB11",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "DFSDM1_CKIN7",
+        "ETH",
+        "ETH_MII_TX_EN",
+        "EVENTOUT",
+        "I2C2_SDA",
+        "LCD_G5",
+        "LPTIM2_ETR",
+        "OTG_HS_ULPI_D4",
+        "RMII_TX_EN",
+        "TIM2_CH4",
+        "USART3_RX"
+      ],
+      "source_pages": [
+        61,
+        75
+      ]
+    },
+    "P11": {
+      "name": "PF12",
+      "kind": "gpio",
+      "functions": [
+        "ADC1_INN2",
+        "ADC1_INP6",
+        "EVENTOUT",
+        "FMC_A6",
+        "OCTOSPIM_P2_DQS",
+        "TIM24_CH2"
+      ],
+      "source_pages": [
+        61,
+        72
+      ]
+    },
+    "P12": {
+      "name": "PE12",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "COMP1_OUT",
+        "DFSDM1_DATIN5",
+        "EVENTOUT",
+        "FMC_AD9",
+        "FMC_D9",
+        "LCD_B4",
+        "SAI4_SCK_B",
+        "SPI4_SCK",
+        "TIM1_CH3N"
+      ],
+      "source_pages": [
+        61,
+        74
+      ]
+    },
+    "P13": {
+      "name": "PE13",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "COMP2_OUT",
+        "DFSDM1_CKIN5",
+        "EVENTOUT",
+        "FMC_AD10",
+        "FMC_D10",
+        "LCD_DE",
+        "SAI4_FS_B",
+        "SPI4_MISO",
+        "TIM1_CH3"
+      ],
+      "source_pages": [
+        61,
+        74
+      ]
+    },
+    "P14": {
+      "name": "PE15",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "FMC_AD12",
+        "FMC_D12",
+        "LCD_R7",
+        "TIM1_BKIN",
+        "TIM1_BKIN_COMP12",
+        "USART10_CK"
+      ],
+      "source_pages": [
+        61,
+        74
+      ]
+    },
+    "P15": {
+      "name": "PH6",
+      "kind": "gpio",
+      "functions": [
+        "DCMI_D8",
+        "ETH_MII_RXD2",
+        "EVENTOUT",
+        "FMC_SDNE1",
+        "I2C2_SMBA",
+        "PSSI_D8",
+        "SPI5_SCK",
+        "TIM12_CH1"
+      ],
+      "source_pages": [
+        61,
+        75
+      ]
+    },
+    "R1": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "R2": {
+      "name": "PA2",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP14",
+        "BOOT",
+        "ETH_MDIO",
+        "EVENTOUT",
+        "LCD_R1",
+        "LPTIM4_OUT",
+        "MDIOS_MDIO",
+        "OCTOSPIM_P1_IO0",
+        "SAI4_SCK_B",
+        "TIM15_CH1",
+        "TIM2_CH3",
+        "TIM5_CH3",
+        "USART2_TX",
+        "WKUP2"
+      ],
+      "source_pages": [
+        61,
+        68
+      ]
+    },
+    "R3": {
+      "name": "PA0_C",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INN1",
+        "ADC12_INP0"
+      ],
+      "source_pages": [
+        61,
+        68
+      ]
+    },
+    "R4": {
+      "name": "PH3",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN13",
+        "ADC3_INP14",
+        "ETH_MII_COL",
+        "EVENTOUT",
+        "FMC_SDNE0",
+        "LCD_R1",
+        "OCTOSPIM_P1_IO5",
+        "SAI4_MCLK_B"
+      ],
+      "source_pages": [
+        61,
+        69
+      ]
+    },
+    "R5": {
+      "name": "PH5",
+      "kind": "gpio",
+      "functions": [
+        "ADC3_INN15",
+        "EVENTOUT",
+        "FMC_SDNWE",
+        "I2C2_SDA",
+        "SPI5_NSS"
+      ],
+      "source_pages": [
+        61,
+        69
+      ]
+    },
+    "R6": {
+      "name": "PC4",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP4",
+        "COMP1_INM",
+        "DFSDM1_CKIN2",
+        "ETH_MII_RXD0",
+        "ETH_R",
+        "EVENTOUT",
+        "FMC_A22",
+        "FMC_SDNE0",
+        "I2S1_MCK",
+        "LCD_R7",
+        "MII_RXD0",
+        "OPAMP1",
+        "PWR_DEEPSLEEP",
+        "SDMMC2_CKIN",
+        "SPDIFRX1_IN3",
+        "VOUT"
+      ],
+      "source_pages": [
+        61,
+        71
+      ]
+    },
+    "R7": {
+      "name": "PA6",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INP3",
+        "BOOT",
+        "DCK",
+        "DCMI_PIXCLK",
+        "EVENTOUT",
+        "I2S1",
+        "I2S6_SDI",
+        "LCD_G2",
+        "MDIOS_MDC",
+        "OCTOSPIM_P1_IO3",
+        "PSSI_P",
+        "SDI",
+        "SPI1_MISO",
+        "SPI6_MISO",
+        "TIM13_CH1",
+        "TIM1_BKIN",
+        "TIM1_BKIN_COMP12",
+        "TIM3_CH1",
+        "TIM8_BKIN",
+        "TIM8_BKIN_COMP12"
+      ],
+      "source_pages": [
+        61,
+        70
+      ]
+    },
+    "R8": {
+      "name": "PB0",
+      "kind": "gpio",
+      "functions": [
+        "ADC12_INN5",
+        "ADC12_INP9",
+        "COMP1_INP",
+        "DFSDM1_CKOUT",
+        "ETH_MII_RXD2",
+        "EVENTOUT",
+        "LCD_G1",
+        "LCD_R3",
+        "OCTOSPIM_P1_IO1",
+        "OPAMP1_VINP",
+        "OTG_HS_ULPI_D1",
+        "TIM1_CH2N",
+        "TIM3_CH3",
+        "TIM8_CH2N",
+        "UART4_CTS"
+      ],
+      "source_pages": [
+        61,
+        72
+      ]
+    },
+    "R9": {
+      "name": "PE10",
+      "kind": "gpio",
+      "functions": [
+        "COMP2_INM",
+        "DFSDM1_DATIN4",
+        "EVENTOUT",
+        "FMC_AD7",
+        "FMC_D7",
+        "OCTOSPIM_P1_IO7",
+        "TIM1_CH2N",
+        "UART7_CTS"
+      ],
+      "source_pages": [
+        61,
+        74
+      ]
+    },
+    "R10": {
+      "name": "PF14",
+      "kind": "gpio",
+      "functions": [
+        "ADC2_INN2",
+        "ADC2_INP6",
+        "DFSDM1_CKIN6",
+        "EVENTOUT",
+        "FMC_A8",
+        "I2C4_SCL",
+        "TIM24_CH4"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "R11": {
+      "name": "PE9",
+      "kind": "gpio",
+      "functions": [
+        "COMP2_INP",
+        "DFSDM1_CKOUT",
+        "E",
+        "EVENTOUT",
+        "FMC_AD6",
+        "FMC_D6",
+        "OCTOSPIM_P1_IO6",
+        "OPAMP2_VINP",
+        "TIM1_CH1",
+        "UART7_D",
+        "UART7_RTS"
+      ],
+      "source_pages": [
+        61,
+        73
+      ]
+    },
+    "R12": {
+      "name": "PE11",
+      "kind": "gpio",
+      "functions": [
+        "BOOT",
+        "COMP2_INP",
+        "DFSDM1_CKIN4",
+        "EVENTOUT",
+        "FMC_AD8",
+        "FMC_D8",
+        "LCD_G3",
+        "OCTOSPIM_P1_NCS",
+        "SAI4_SD_B",
+        "SPI4_NSS",
+        "TIM1_CH2"
+      ],
+      "source_pages": [
+        61,
+        74
+      ]
+    },
+    "R13": {
+      "name": "VCAP",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "R14": {
+      "name": "VDDLDO",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    },
+    "R15": {
+      "name": "VSS",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        61
+      ]
+    }
+  },
+  "metadata": {
+    "document_status": "Production data",
+    "profile_origin": "Derived from locally supplied datasheets with visual ballout verification"
+  }
+}

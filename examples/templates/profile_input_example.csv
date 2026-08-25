@@ -1,0 +1,5 @@
+position,pin_name,kind,functions,source_pages,notes
+1,VDD,power,,10|20,
+2,PA0,gpio,UART1_TX|ADC1_IN0,10|21,
+3,VSS,ground,,10|22,
+4,NRST,reset,,10|22,

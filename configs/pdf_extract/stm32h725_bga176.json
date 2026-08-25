@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "STMicroelectronics",
+    "part_number": "STM32H725xE/G",
+    "document": "DS13311",
+    "revision": "5"
+  },
+  "package": {
+    "name": "BGA176+25",
+    "nominal_ball_count": 176,
+    "extra_ground_ball_count": 25,
+    "body_mm": [10.0, 10.0],
+    "pitch_mm": 0.65
+  },
+  "pdf_table": {
+    "pages": "63-94",
+    "table_indices": "all",
+    "columns": {
+      "pin_name": 8,
+      "position": 6,
+      "functions": [12, 13],
+      "notes": [11]
+    },
+    "expected_table_positions": 176,
+    "position_pattern": "[A-HJ-NPR](?:1[0-5]|[1-9])",
+    "pin_name_patterns": [
+      "P[A-K][0-9]{1,2}(?:_C)?",
+      "VDD50USB|VDD33USB|VSSSMPS|VDDSMPS|VLXSMPS|VFBSMPS|VDDLDO|VCAP|VBAT|VREF\\+|VREF-|VSSA|VDDA|VSS|VDD|NRST|PDR_ON|BOOT0?|NC"
+    ],
+    "pin_aliases": {
+      "PC14": "PC14-OSC32_IN",
+      "PC15": "PC15-OSC32_OUT",
+      "PH0": "PH0-OSC_IN",
+      "PH1": "PH1-OSC_OUT"
+    },
+    "fallback_pin_from_functions": false,
+    "append_continuation_rows": true
+  },
+  "extra_ground_grid": {
+    "rows": ["F", "G", "H", "J", "K"],
+    "columns": [6, 7, 8, 9, 10],
+    "name": "VSS",
+    "source_page": 61
+  },
+  "visual_verification_pages": [61, 63, 94],
+  "metadata": {
+    "document_status": "Production data",
+    "csv_label": "STM32H725"
+  }
+}

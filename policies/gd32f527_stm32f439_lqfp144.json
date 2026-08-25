@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "name": "GD32F527 versus STM32F439 LQFP144 reviewed aliases",
+  "name_aliases": {
+    "PC15-OSC32OUT": "PC15-OSC32_OUT",
+    "PC14-OSC32IN": "PC14-OSC32_IN",
+    "PH0-OSCIN": "PH0-OSC_IN",
+    "PH1-OSCOUT": "PH1-OSC_OUT"
+  },
+  "pair_rules": [
+    {
+      "left": "VREFP",
+      "right": "VREF+",
+      "status": "review",
+      "reason": "Both are positive analog-reference pins, but GD32F527 specifies ADC supply/reference constraints that must be checked against the board voltage and reference topology."
+    }
+  ],
+  "function_family_prefixes": [
+    {"prefix": "TRACE", "family": "TRACE"},
+    {"prefix": "TIMER", "family": "TIM"},
+    {"prefix": "TIM", "family": "TIM"},
+    {"prefix": "USART", "family": "UART"},
+    {"prefix": "UART", "family": "UART"},
+    {"prefix": "SPI", "family": "SPI/I2S"},
+    {"prefix": "I2S", "family": "SPI/I2S"},
+    {"prefix": "I2C", "family": "I2C"},
+    {"prefix": "SAI", "family": "SAI"},
+    {"prefix": "EXMC", "family": "FMC/EXMC"},
+    {"prefix": "FMC", "family": "FMC/EXMC"},
+    {"prefix": "DCI", "family": "DCMI"},
+    {"prefix": "DCMI", "family": "DCMI"},
+    {"prefix": "TLI", "family": "LCD"},
+    {"prefix": "LCD", "family": "LCD"},
+    {"prefix": "SDIO", "family": "SDIO"},
+    {"prefix": "CAN", "family": "CAN"},
+    {"prefix": "USB", "family": "USB"},
+    {"prefix": "OTG", "family": "USB"},
+    {"prefix": "ETH", "family": "ETH"},
+    {"prefix": "ADC", "family": "ADC"},
+    {"prefix": "DAC", "family": "DAC"},
+    {"prefix": "RTC", "family": "RTC"},
+    {"prefix": "WKUP", "family": "WAKEUP"},
+    {"prefix": "EVENTOUT", "family": "EVENTOUT"}
+  ]
+}

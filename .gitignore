@@ -1,0 +1,32 @@
+# Local source documents and generated comparison artifacts
+/input/
+/output/
+/profiles/
+/tmp/
+/work/
+
+# Confidential engineering-evaluation material
+/examples/profiles/GD32H779_BGA176.json
+/configs/pdf_extract/gd32h779_bga176.json
+/configs/pdf_extract/gd32e535vetx_lqfp100.json
+/policies/gd32e505_gd32e535_lqfp100.json
+
+# Python build and cache files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

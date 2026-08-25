@@ -1,0 +1,418 @@
+{
+  "schema_version": "1.0",
+  "device": {
+    "vendor": "GigaDevice",
+    "part_number": "GD32C231F6/F8PxTR",
+    "document": "GD32C231xx 数据手册",
+    "revision": "1.7 (2026-06-15)"
+  },
+  "package": {
+    "name": "TSSOP20 (P)",
+    "nominal_ball_count": 20,
+    "extra_ground_ball_count": 0,
+    "body_mm": [
+      6.5,
+      4.4
+    ],
+    "pitch_mm": 0.65
+  },
+  "balls": {
+    "1": {
+      "name": "PB7",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "I2C0_SCL",
+        "I2C0_SDA",
+        "RTC_REFIN",
+        "SPI1_MOSI",
+        "TIMER0_CH3",
+        "TIMER15_CH0",
+        "TIMER16_CH0_ON",
+        "TIMER2_CH0",
+        "TIMER2_CH3",
+        "USART0_RX",
+        "USART1_CTS"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": "5VT"
+    },
+    "2": {
+      "name": "PC14-OSCXIN",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "OSC32IN",
+        "OSCIN",
+        "TIMER0_BRKIN1",
+        "TIMER0_ETI",
+        "TIMER16_CH0",
+        "TIMER2_CH1",
+        "USART0_TX",
+        "USART1_RTS_DE_CK"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "3": {
+      "name": "PC15-OSCXOUT",
+      "kind": "gpio",
+      "functions": [
+        "OSC32EN",
+        "OSC32OUT",
+        "OSCEN",
+        "OSCOUT",
+        "TIMER0_ETI",
+        "TIMER2_CH2"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "4": {
+      "name": "VDD/VDDA/VREFP",
+      "kind": "power",
+      "functions": [],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "5": {
+      "name": "VSS/VSSA/VREFN",
+      "kind": "ground",
+      "functions": [],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "6": {
+      "name": "PF2-NRST",
+      "kind": "reset",
+      "functions": [
+        "CK_OUT0",
+        "TIMER0_CH3"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "7": {
+      "name": "PA0",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN0",
+        "CMP0_IM5",
+        "CMP0_OUT",
+        "SPI1_SCK",
+        "TIMER0_CH0",
+        "TIMER15_CH0",
+        "USART0_TX",
+        "USART1_CTS",
+        "WKUP0"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "8": {
+      "name": "PA1",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN1",
+        "CMP0_IP",
+        "EVENTOUT",
+        "I2C0_SMBA",
+        "I2S0_CK",
+        "SPI0_SCK",
+        "SPI1_IO2",
+        "TIMER0_CH1",
+        "TIMER16_CH0",
+        "USART0_RX",
+        "USART1_RTS_DE_CK"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": "5VT"
+    },
+    "9": {
+      "name": "PA2",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN2",
+        "CMP1_IM5",
+        "CMP1_OUT",
+        "I2S0_SD",
+        "SPI0_MOSI",
+        "SPI1_IO3",
+        "TIMER0_CH2",
+        "TIMER15_CH0_ON",
+        "TIMER2_ETI",
+        "USART1_TX",
+        "WKUP3"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "10": {
+      "name": "PA3",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN3",
+        "CMP1_IP",
+        "EVENTOUT",
+        "SPI1_MISO",
+        "TIMER0_CH0_ON",
+        "TIMER0_CH3",
+        "USART1_RX"
+      ],
+      "source_pages": [
+        42
+      ],
+      "notes": ""
+    },
+    "11": {
+      "name": "PA4",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN4",
+        "EVENTOUT",
+        "I2S0_WS",
+        "RTC_OUT0",
+        "RTC_OUT1",
+        "RTC_TS",
+        "SPI0_NSS",
+        "SPI1_MOSI",
+        "TIMER0_CH1_ON",
+        "TIMER13_CH0",
+        "TIMER16_CH0_ON",
+        "USART1_TX",
+        "WKUP1"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "12": {
+      "name": "PA5",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN5",
+        "EVENTOUT",
+        "I2S0_CK",
+        "SPI0_SCK",
+        "SPI1_IO2",
+        "TIMER0_CH0",
+        "TIMER0_CH2_ON",
+        "USART1_RX"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "13": {
+      "name": "PA6",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN6",
+        "CMP0_OUT",
+        "I2S0_MCK",
+        "SPI0_MISO",
+        "SPI1_IO3",
+        "TIMER0_BRKIN0",
+        "TIMER15_CH0",
+        "TIMER2_CH0"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "14": {
+      "name": "PA7",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN7",
+        "CMP1_OUT",
+        "I2S0_SD",
+        "SPI0_MOSI",
+        "TIMER0_CH0_ON",
+        "TIMER13_CH0",
+        "TIMER16_CH0",
+        "TIMER2_CH1"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "15": {
+      "name": "PA8",
+      "kind": "gpio",
+      "functions": [
+        "CK_OUT0",
+        "CK_OUT1",
+        "EVENTOUT",
+        "I2S0_WS",
+        "SPI0_NSS",
+        "SPI1_NSS",
+        "TIMER0_CH0",
+        "TIMER0_CH1_ON",
+        "TIMER0_CH2_ON",
+        "TIMER13_CH0",
+        "TIMER2_CH2",
+        "TIMER2_CH3",
+        "USART0_RX",
+        "USART1_TX"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "16": {
+      "name": "PA11[PA9]",
+      "kind": "gpio",
+      "functions": [
+        "CK_OUT0",
+        "CMP0_OUT",
+        "EVENTOUT",
+        "I2C0_SCL",
+        "I2C1_SCL",
+        "I2S0_MCK",
+        "SPI0_MISO",
+        "SPI1_IO2",
+        "SPI1_MISO",
+        "TIMER0_BRKIN1",
+        "TIMER0_CH1",
+        "TIMER0_CH3",
+        "TIMER2_ETI",
+        "USART0_CTS",
+        "USART0_TX"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": "5VT"
+    },
+    "17": {
+      "name": "PA12[PA10]",
+      "kind": "gpio",
+      "functions": [
+        "ADC_IN12",
+        "CK_OUT1",
+        "CMP1_OUT",
+        "EVENTOUT",
+        "I2C0_SDA",
+        "I2C1_SDA",
+        "I2S0_SD",
+        "I2S_CKIN",
+        "SPI0_MOSI",
+        "SPI1_IO3",
+        "SPI1_MOSI",
+        "TIMER0_CH2",
+        "TIMER0_ETI",
+        "TIMER16_BRKIN0",
+        "USART0_RTS_DE_CK",
+        "USART0_RX"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "18": {
+      "name": "PA13",
+      "kind": "gpio",
+      "functions": [
+        "EVENTOUT",
+        "SWDIO",
+        "TIMER2_ETI",
+        "USART1_RX"
+      ],
+      "source_pages": [
+        43
+      ],
+      "notes": ""
+    },
+    "19": {
+      "name": "PA14-BOOT0",
+      "kind": "gpio",
+      "functions": [
+        "BOOT0",
+        "CK_OUT1",
+        "EVENTOUT",
+        "I2S0_WS",
+        "SPI0_NSS",
+        "SWCLK",
+        "TIMER0_CH0",
+        "USART0_RTS_DE_CK",
+        "USART1_RX",
+        "USART1_TX"
+      ],
+      "source_pages": [
+        44
+      ],
+      "notes": ""
+    },
+    "20": {
+      "name": "PB6",
+      "kind": "gpio",
+      "functions": [
+        "CMP1_IM4",
+        "I2C0_SCL",
+        "I2C0_SMBA",
+        "I2S0_CK",
+        "I2S0_MCK",
+        "I2S0_SD",
+        "SPI0_MISO",
+        "SPI0_MOSI",
+        "SPI0_SCK",
+        "TIMER0_CH1",
+        "TIMER0_CH2",
+        "TIMER15_BRKIN0",
+        "TIMER15_CH0_ON",
+        "TIMER16_BRKIN0",
+        "TIMER2_CH0",
+        "TIMER2_CH1",
+        "TIMER2_CH2",
+        "USART0_CTS",
+        "USART0_RTS_DE_CK",
+        "USART0_TX",
+        "WKUP2"
+      ],
+      "source_pages": [
+        44
+      ],
+      "notes": "5VT"
+    }
+  },
+  "metadata": {
+    "document_status": "Released datasheet",
+    "package_code": "P = TSSOP20",
+    "ordering_codes": [
+      "GD32C231F8P6TR",
+      "GD32C231F8P7TR",
+      "GD32C231F6P6TR"
+    ],
+    "scope": "TSSOP20 family-level superset for F6/F8",
+    "csv_label": "GD32C231Fx",
+    "profile_origin": "Extracted from PDF tables by chip-p2p",
+    "source_pdf": "GD32C231xx_数据手册_Rev1.7.pdf",
+    "source_pdf_sha256": "64ab2034fdfa45d70d16c0a84e045642e3f76d31ceeb525940425474b029d64a",
+    "extraction_config": "gd32c231fx_tssop20.json"
+  }
+}

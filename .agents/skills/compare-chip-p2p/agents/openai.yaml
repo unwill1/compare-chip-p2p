@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCU Resource & PIN Comparator"
+  short_description: "Compare MCU resources or detailed package PIN compatibility"
+  default_prompt: "Use $compare-chip-p2p to compare MCU resources or detailed package PIN compatibility."
